@@ -54,6 +54,8 @@ DEFAULT_CONFIG = {
     "telegram_chat_id": "",
     "remind_days_before": 1,
     "notify_new_events": True,
+    # 이 단어가 제목·내용에 있는 행사는 아이 맞춤 판정이 '가능'이어도 알림을 보낸다 (🍳 표시). 빈 목록이면 끔
+    "watch_keywords": ["쿠킹", "요리", "쿠키", "베이킹", "제빵", "푸드 클래스", "푸드클래스", "푸드 체험"],
     "port": 8765,
 }
 

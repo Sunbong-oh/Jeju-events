@@ -22,7 +22,7 @@ def _line(ev):
     t = html.escape(ev.get("title") or ev.get("post_title") or "")
     end_time = f" {ev['apply_end_time']}까지" if ev.get("apply_end_time") else ""
     info = f"{html.escape(ev['info'])}\n" if ev.get("info") else ""
-    star = ("🎵 " if ev.get("_liked") else "") + ("⭐ " if ev.get("_fit") == "good" else "")
+    star = ("🍳 " if ev.get("_watch") else "") + ("🎵 " if ev.get("_liked") else "") + ("⭐ " if ev.get("_fit") == "good" else "")
     loc = ev.get("_where") or {}
     km = f" · 집에서 약 {loc['km']}km" if "km" in loc else ""
     place = f"📍 {loc['area']}{km}\n" if loc else ""
@@ -80,18 +80,27 @@ def notify(new_events=(), today=None, log=print):
         if zone(e["_where"].get("area")) == "out" and not is_big(e, cfg):
             return False
         return e["_fit"] == "good" or not max_km or e["_where"].get("km", 0) <= max_km
+    kws = [k for k in cfg.get("watch_keywords", []) if k]
+
+    def watched(e):
+        """관심 키워드(쿠킹 등)가 든 행사. 어른·노동자 등 '맞지 않음'과 제주 밖은 제외."""
+        text = " ".join(str(e.get(k) or "") for k in ("title", "post_title", "info", "snippet"))
+        ok = bool(kws) and e["_fit"] != "no" and is_jeju(e) and any(k in text for k in kws)
+        e["_watch"] = ok
+        return ok
+
     # 알림을 항목마다 따로 보내지 않고 하루치 묶음으로 보낸다
     blocks = []  # (key 목록, 텍스트)
     if cfg.get("notify_new_events") and new_events:
         upcoming = lambda e: max(e.get("apply_end") or "", e.get("event_end") or e.get("event_start") or "") >= today.isoformat()
-        dated = [e for e in new_events if upcoming(e) and wanted(e)]
+        dated = [e for e in new_events if upcoming(e) and (wanted(e) or watched(e))]
         dated.sort(key=lambda e: (not e["_liked"], e["_fit"] != "good"))  # 좋아하는 것·추천 먼저
         if dated:
             blocks.append(([], f"🆕 <b>새 행사 {len(dated)}건</b>"))
             blocks += [([], _line(e)) for e in dated[:15]]
             if len(dated) > 15:
                 blocks.append(([], f"…외 {len(dated) - 15}건은 웹페이지에서 확인"))
-    due = [d for d in due_today(db, today, cfg.get("remind_days_before", 1)) if wanted(d[2])]
+    due = [d for d in due_today(db, today, cfg.get("remind_days_before", 1)) if wanted(d[2]) or watched(d[2])]
     if due:
         blocks.append(([], f"📅 <b>{today:%m/%d} 오늘의 일정 {len(due)}건</b>"))
         blocks += [([key], f"{head}\n{_line(ev)}") for key, head, ev in due]
