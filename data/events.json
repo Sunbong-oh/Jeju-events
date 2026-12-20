@@ -14216,7 +14216,7 @@
   {
    "title": "[제남] 숨비소리, 제주를 노래하다 14시 공연",
    "apply_start": "2026-12-08",
-   "apply_end": "2026-12-20",
+   "apply_end": "2026-12-19",
    "apply_end_time": "00:00",
    "event_start": "2026-12-19",
    "event_end": "2026-12-19",
@@ -14225,7 +14225,7 @@
    "post_title": "[제남] 숨비소리, 제주를 노래하다 14시 공연",
    "url": "https://org.jje.go.kr/jjeEducation/view.jje?menuCd=DOM_000000502002000000&educationSid=ED_0000000004070&manageCode=&eduCate=&edu2Cate=",
    "posted": "2026-12-03",
-   "info": "공공도서관 (제남도서관) · 대상: 유아 학생 학부모 가족 일반 교직원 · 접수중",
+   "info": "공공도서관 (제남도서관) · 대상: 유아 학생 학부모 가족 일반 교직원 · 마감",
    "snippet": "",
    "source": "jje",
    "hidden": false,
@@ -14236,7 +14236,7 @@
   {
    "title": "[제남] 숨비소리, 제주를 노래하다 11시 공연",
    "apply_start": "2026-12-08",
-   "apply_end": "2026-12-20",
+   "apply_end": "2026-12-19",
    "apply_end_time": "00:00",
    "event_start": "2026-12-19",
    "event_end": "2026-12-19",
@@ -14245,7 +14245,7 @@
    "post_title": "[제남] 숨비소리, 제주를 노래하다 11시 공연",
    "url": "https://org.jje.go.kr/jjeEducation/view.jje?menuCd=DOM_000000502002000000&educationSid=ED_0000000004069&manageCode=&eduCate=&edu2Cate=",
    "posted": "2026-12-03",
-   "info": "공공도서관 (제남도서관) · 대상: 유아 학생 학부모 가족 일반 · 접수중",
+   "info": "공공도서관 (제남도서관) · 대상: 유아 학생 학부모 가족 일반 · 마감",
    "snippet": "",
    "source": "jje",
    "hidden": false,
@@ -16212,6 +16212,23 @@
    "source": "visitjeju",
    "hidden": false,
    "memo": ""
+  },
+  {
+   "apply_start": "2026-12-01",
+   "apply_end": "2026-12-01",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-01",
+   "title": "제주 1월 여행 날씨와 옷차림, 가볼만한곳 축제부터 한라산 눈 산행 예약까지",
+   "snippet": "1월 제주시의 아침 평균 기온은 3.7℃, 낮 평균 기온은 8.6℃예요.\n제주 1월 여행은 육지보다 덜 춥지만 비와 눈이 번갈아 오는 달이에요.\n날씨와 옷차림, 가볼만한곳, 축제부터 한라산 눈 산행 예약까지 차례로 정리했어요.\n제주 1월 날씨, 평년값으로 보면\n기상청 평년값(1991~2020년)으로 보면 제주시 1월 평균기온은 6.1℃예요.\n제주시 : 평균 6.1℃, 낮 8.6℃, 아침 3.7℃\n서귀포 : 평균 7.2℃, 낮 10.8℃, 아침 4.1℃\n비·눈 온 날 : 제주시 12.2일, 서귀포 9.8일\n눈 온 날 : 제주시 7.2일, 서귀포 3.8일\n한라산 남쪽 서귀포가 제주시보다 평균 1.1℃ 따뜻해요.\n눈 온 날은 제주시가 서귀포의 두 배 가까이 돼요.\n평년값은 30년 평균이라 해마다 차이가 나요.\n2024년 1월에는 제주도 평균기온이 7.8℃로 평년보다 1.6℃ 높았어요.\n여행 옷차림, 서귀포와 제주시가 달라요\n낮 기온이 10℃ 안팎이라 두꺼운 외투 하나에 얇은 겉옷을 겹치는 편이 편해요.\n제주시는 한 달에 12일쯤 비나 눈이 와서 물이 덜 스미는 겉옷이 쓸모 있어요.\n서귀포 일정이 많다면 안쪽을 가볍게 입고 목도리로 온도를 맞추면 돼요.\n한라산이나 ",
+   "id": "auddmsz-224522814491-0",
+   "blog": "네이버 검색",
+   "post_title": "제주 1월 여행 날씨와 옷차림, 가볼만한곳 축제부터 한라산 눈 산행 예약까지",
+   "url": "https://blog.naver.com/auddmsz/224522814491",
+   "posted": "2026-12-20",
+   "source": "auto",
+   "poster": "https://postfiles.pstatic.net/MjAyNjEyMTlfMTQ2/MDAxNzk3NjU5MTc2MDUy.BgNODI30wfD9l05RheOKPMjfXXdk_Y_XhFElxshFb-Qg.01PZEo6wyQT6Ez1vidBBJxUfZYKQfdk3S_dten3Flx8g.PNG/image.png?type=w773",
+   "hidden": false,
+   "memo": ""
   }
  ],
  "seen_posts": [
@@ -16231,6 +16248,7 @@
   "answlaks-337:224472171057",
   "arias8151:224495392319",
   "arihappy:224430572679",
+  "auddmsz:224522814491",
   "autumn_13:224460150920",
   "autumn_13:224498856709",
   "bambijjeong:224458996679",
